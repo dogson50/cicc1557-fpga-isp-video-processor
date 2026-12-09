@@ -1,0 +1,40 @@
+# FPGA build products
+*.bit
+*.bin
+*.jed
+*.sof
+*.rbf
+*.db
+*.area
+*.timing
+*.tsm
+*.log
+*_Runs/
+**/Runs/
+**/Listings/
+**/Objects/
+**/Output/
+**/output/
+
+# Keil build products and user settings
+*.axf
+*.hex
+*.o
+*.crf
+*.d
+*.map
+*.lst
+*.dep
+*.uvoptx
+*.uvguix.*
+*.iex
+*.Bak
+*.bak
+
+# Archives and local scratch
+*.zip
+*.rar
+*_audit*
+__pycache__/
+.DS_Store
+Thumbs.db
